@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order - Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="lang-en ltr">
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="en">Store</span>
+                <span class="ar">المتجر</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">
+                    <span class="en">Home</span>
+                    <span class="ar">الرئيسية</span>
+                </a>
+                <a href="order.html" class="active">
+                    <span class="en">Request Service</span>
+                    <span class="ar">طلب خدمة</span>
+                </a>
+                <button id="langToggle" class="lang-btn">عربي</button>
+            </div>
+        </div>
+    </nav>
+    <main class="container">
+        <section class="order-section fade-in">
+            <h2>
+                <span class="en">Submit Research Request</span>
+                <span class="ar">قدم طلب بحث</span>
+            </h2>
+            <form id="orderForm" class="order-form">
+                <div class="form-group">
+                    <label for="fullName">
+                        <span class="en">Full Name *</span>
+                        <span class="ar">الاسم الكامل *</span>
+                    </label>
+                    <input type="text" id="fullName" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">
+                        <span class="en">Phone Number *</span>
+                        <span class="ar">رقم الهاتف *</span>
+                    </label>
+                    <input type="tel" id="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="product">
+                        <span class="en">Research Topic / Subject *</span>
+                        <span class="ar">موضوع البحث / التخصص *</span>
+                    </label>
+                    <input type="text" id="product" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="quantity">
+                        <span class="en">Number of Pages</span>
+                        <span class="ar">عدد الصفحات</span>
+                    </label>
+                    <input type="number" id="quantity" min="1" value="10">
+                </div>
+
+                <div class="form-group">
+                    <label for="address">
+                        <span class="en">University / College</span>
+                        <span class="ar">الجامعة / الكلية</span>
+                    </label>
+                    <input type="text" id="address">
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">
+                        <span class="en">Additional Requirements / Notes</span>
+                        <span class="ar">متطلبات إضافية / ملاحظات</span>
+                    </label>
+                    <textarea id="notes" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-btn">
+                    <span class="en">Send via WhatsApp</span>
+                    <span class="ar">إرسال عبر واتساب</span>
+                </button>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
